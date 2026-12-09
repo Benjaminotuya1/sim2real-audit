@@ -34,7 +34,7 @@ JSON file into `results/`, and nothing in the manuscript is typed by hand.
 
 ## Conventions
 
-Dose is a command in [0, 1]; effective amplitude is `min(1, g * dose)` where
+Dose is a command bounded at 1.2 (the ground-truth ramp covers 0 to 1.0); effective amplitude is `min(1, g * dose)` where
 `g` is the electrode-tissue coupling of the patient, drawn from U(0.70, 1.40).
 The ground-truth floor is the first command at which band power, measured with
 no noise, comes within 15% of the 0.030 measurement floor. Overshoot and
@@ -48,3 +48,4 @@ error, and the controllers are deliberately simple. The four alternative model
 classes in `../results/variants.json` and `../results/kuramoto.json` are
 calibrated only at zero stimulation: band power and peak frequency are matched
 there, and nothing else is tuned.
+

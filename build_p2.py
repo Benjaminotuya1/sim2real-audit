@@ -259,7 +259,10 @@ para(
     "tolerance. The third replaces slope estimation with the device's own "
     "measurement floor: freezing is triggered when band power stays below "
     "1.10 times the floor for four consecutive ticks. The first design has no "
-    "freezing mechanism at all by construction and serves as the control.")
+    "freezing mechanism at all by construction and serves as the control. "
+    "Commands are bounded at 1.2 while the ground-truth ramp covers 0 to 1.0, "
+    "so a controller may run past the range over which the floor was defined; "
+    "the effective amplitude delivered to the tissue is capped at 1.0.")
 
 head("2.5 Metrics", 2)
 para(
