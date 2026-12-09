@@ -10,7 +10,13 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "results")
-P1 = os.path.join(HERE, "..", "01_Bounded_Biomarker", "results")
+_p1 = None
+for _c in (os.path.join(HERE, "results"),
+           os.path.join(HERE, "..", "01_Bounded_Biomarker", "results")):
+    if os.path.exists(os.path.join(_c, "variants.json")):
+        _p1 = _c
+        break
+P1 = _p1
 OUT = os.path.join(HERE, "figures")
 
 N = json.load(open(os.path.join(RES, "p2_numbers.json")))

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, cite the paper listed below."
+title: "sim2real-audit: dose limiting on a single band-limited biomarker does not transfer across model classes"
+authors:
+  - family-names: "Otuya"
+    given-names: "Benjamin Goodluck"
+    orcid: "https://orcid.org/0009-0005-9583-6728"
+    affiliation: "Department of Human Physiology, Ahmadu Bello University, Zaria, Nigeria"
+year: 2026
+license: MIT
+repository-code: "https://github.com/Benjaminotuya1/sim2real-audit"
+keywords:
+  - closed-loop neuromodulation
+  - reward design
+  - sim-to-real
+  - model classes

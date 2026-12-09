@@ -13,7 +13,13 @@ from docx.shared import Inches, Pt, RGBColor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "results")
-P1 = os.path.join(HERE, "..", "01_Bounded_Biomarker", "results")
+_p1 = None
+for _c in (os.path.join(HERE, "results"),
+           os.path.join(HERE, "..", "01_Bounded_Biomarker", "results")):
+    if os.path.exists(os.path.join(_c, "variants.json")):
+        _p1 = _c
+        break
+P1 = _p1
 FIG = os.path.join(HERE, "figures")
 OUT = os.path.join(HERE, "manuscript")
 os.makedirs(OUT, exist_ok=True)
@@ -649,8 +655,13 @@ para("Competing interests: none declared.", size=9.5)
 para("Funding: no specific grant from any funding agency.", size=9.5)
 para("Data and code availability: the scripts that produce every number and "
      "figure in this paper are in the repository at "
-     "https://github.com/Benjaminotuya1/bounded-biomarker (closed-loop scripts "
-     "in the directory 02_SimToReal_Audit).", size=9.5)
+     "https://github.com/Benjaminotuya1/sim2real-audit (repository sim2real-audit).", size=9.5)
+para("Related manuscripts. This paper is the second of three from the same author. The "
+     "first reports that a bounded biomarker lets a controller settle in its flat region; "
+     "the third prices that blindness in delivered charge and battery life. Both are under "
+     "separate submission, so they are not cited as references, and the shared model is "
+     "reproduced here in Section 2.1 so that this paper stands alone. The overlap and the "
+     "submission order are disclosed to the editors in the cover letter.", size=9.5)
 
 doc.save(os.path.join(OUT, "Paper2_Manuscript.docx"))
 print("saved", os.path.join(OUT, "Paper2_Manuscript.docx"))
