@@ -182,8 +182,10 @@ para(
     "the recording, so at some amplitude it must stop falling, and if broadband "
     "activity keeps falling beyond that point then the band score ceases to "
     "separate doses that differ physiologically. This was shown in a companion "
-    "model, where band power reached the recording floor at 36% of the dose "
-    "range while broadband activity went on falling by a factor of 37. The "
+    "model (Otuya, submitted to Journal of Neural Engineering), where band "
+    "power reached the recording floor at 36% of the dose "
+    "range while the amplitude of activity went on falling by a factor of 37. "
+    "The "
     "control consequence is that a reward or a setpoint built on the band "
     "cannot rank doses above that floor.")
 
@@ -218,7 +220,8 @@ head("2. Methods", 1)
 head("2.1 Model", 2)
 para(
     "The model is the delay-coupled excitatory-inhibitory rate system used in "
-    "the companion study, reproduced here so that this paper is self-contained. "
+    "the companion study (Otuya, submitted to Journal of Neural Engineering), "
+    "reproduced here so that this paper is self-contained. "
     "Two populations, excitatory E and inhibitory I, are coupled through a "
     "delayed self-excitatory loop and settle into a limit cycle near 23 Hz at "
     f"zero stimulation; the formulation follows the Wilson-Cowan and "
